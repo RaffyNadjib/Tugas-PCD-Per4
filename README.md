@@ -53,3 +53,8 @@ Histogram equalization adalah teknik untuk meratakan distribusi histogram agar k
 
 Penjelasan kode:
 Menggunakan cv2.equalizeHist() untuk mendistribusikan ulang intensitas pixel.
+
+
+
+
+Proses pada teori di kelas dan implementasi pada kode di Google Colab pada dasarnya sama karena menggunakan konsep yang identik dalam pengolahan citra. Perbedaannya terletak pada implementasi, dimana pada teori dilakukan secara manual menggunakan rumus matematika, sedangkan pada kode digunakan library OpenCV yang telah mengotomatisasi proses tersebut sehingga lebih cepat dan efisien.
